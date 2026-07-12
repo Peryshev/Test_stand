@@ -1,0 +1,21 @@
+# Python virtual environment - machine-specific, recreate via
+# `python3 -m venv .venv && pip install -r Zshan/requirements.txt`
+.venv/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# PyInstaller build artifacts (frozen .exe) - regenerable, not source
+Zshan/build/
+Zshan/dist/
+
+# macOS Finder metadata
+.DS_Store
+
+# Claude Code local (machine-specific) settings
+.claude/settings.local.json
+
+# Archived staging folder (129MB) - out of scope, see CLAUDE.md.
+# Also over GitHub's 100MB push limit as-is.
+0_Start .zip

@@ -1,0 +1,6 @@
+pymavlink
+pyqtgraph
+PyQt5
+pandas
+matplotlib
+pyserial
