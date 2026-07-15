@@ -10,6 +10,9 @@ __pycache__/
 Zshan/build/
 Zshan/dist/
 
+# Local test-run output (CSV/PDF reports) - not source, machine-specific
+Zshan/reports/
+
 # macOS Finder metadata
 .DS_Store
 
