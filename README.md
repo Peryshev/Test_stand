@@ -38,7 +38,7 @@ A custom Lua script executes at 15 Hz inside the flight controller, ensuring tes
 
 ### 4. Python Ground Station & Automated Reporting (`Zshan/test_stand_app.py`)
 
-![Real-Time Knee Detection Telemetry](<img width="917" height="522" alt="Screenshot 2026-12-15 at 2 27 30 PM" src="https://github.com/user-attachments/assets/dfbe4cb7-8cbf-460e-b456-a79a85dfa7d8" />)
+![Real-Time Knee Detection Telemetry]<img width="917" height="522" alt="Screenshot 2026-12-15 at 2 27 30 PM" src="https://github.com/user-attachments/assets/dfbe4cb7-8cbf-460e-b456-a79a85dfa7d8" />
 
 *Live telemetry capture showing a constant-power discharge curve, real-time detection of the terminal voltage knee (~8.2 min), and immediate automatic `DISARM` rebound.*
 
