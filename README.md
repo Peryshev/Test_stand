@@ -1,4 +1,4 @@
-<img width="903" height="1200" alt="Screenshot 2026-12-15 at 2 26 46 PM" src="https://github.com/user-attachments/assets/10348911-4373-4d35-a89e-1d83ba912abf" /># Automated Propulsion & Battery Load Test Stand — Prototype (mLRS / ArduPilot HIL)
+# Automated Propulsion & Battery Load Test Stand — Prototype (mLRS / ArduPilot HIL)
 
 A functional **scaled-down desktop prototype** of a wireless hardware-in-the-loop (HIL) test facility designed for automated benchmarking of UAV motors, propellers, ESCs, and battery packs. Built around an **ArduPilot + Lua** edge controller, a **DroneCAN** power sensor, a unified **mLRS bidirectional wireless link**, and a **Python** ground-station analytics suite to validate the full control and telemetry pipeline prior to scaling up to 3 kW – 6 kW high-power loads.
 
@@ -6,8 +6,7 @@ A functional **scaled-down desktop prototype** of a wireless hardware-in-the-loo
 
 ## Hardware Prototype Overview
 
-![Bench Prototype]<img width="903" height="1200" alt="Screenshot 2026-12-15 at 2 26 46 PM" src="https://github.com/user-attachments/assets/9d4e15a9-27d5-41e2-bd3d-6616745f04af" />![Uploading Screenshot 2026-12-15 at 2.27.30 PM.png…]()
-
+![Bench Prototype]<img width="903" height="1200" alt="Screenshot 2026-12-15 at 2 26 46 PM" src="https://github.com/user-attachments/assets/dc858e8d-043c-4be6-a413-e4d6a8e9e5ad" />
 
 The Stage 1 desktop rig validates electrical isolation, closed-loop power regulation, and wireless telemetry on a custom 3D-printed modular test frame:
 - **Flight Controller:** Pixhawk 6C running ArduPilot (`4.6.3`) reconfigured as a deterministic static test driver.
@@ -39,7 +38,7 @@ A custom Lua script executes at 15 Hz inside the flight controller, ensuring tes
 
 ### 4. Python Ground Station & Automated Reporting (`Zshan/test_stand_app.py`)
 
-![Real-Time Knee Detection Telemetry](ВСТАВЬ_СЮДА_ФОТО_ГРАФИКА)
+![Real-Time Knee Detection Telemetry]![Uploading Screenshot 2026-12-15 at 2.27.30 PM.png…]()
 
 *Live telemetry capture showing a constant-power discharge curve, real-time detection of the terminal voltage knee (~8.2 min), and immediate automatic `DISARM` rebound.*
 
